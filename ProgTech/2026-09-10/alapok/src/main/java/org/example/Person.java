@@ -19,6 +19,10 @@ public class Person {
         return nev;
     }
 
+    public String getNem() {
+        return nem;
+    }
+
     public static void harc(Person p1, Person p2) {
         if (p1.eletkor > p2.eletkor) {
             System.out.println(p1.nev + " nyert!");
