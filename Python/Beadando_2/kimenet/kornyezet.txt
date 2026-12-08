@@ -1,0 +1,9 @@
+Python: 3.14.0
+Futtato: /Users/mayerhedda/Documents/GitHub/ELTE/Python/Beadando_2/.venv/bin/python
+venv_aktiv: True
+pandas: 3.1.2
+numpy: 2.5.5
+matplotlib: 3.11.2
+seaborn: 0.13.2
+Nev: Mayer Hedda Adrienn
+Neptun: DRWZQC

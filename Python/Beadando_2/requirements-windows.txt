@@ -1,0 +1,8 @@
+# Windows – telepítés az aktivált venv-ben:  python -m pip install -r requirements-windows.txt
+# Python 3.10 vagy újabb szükséges (python.org telepítő vagy Microsoft Store).
+pandas>=2.1,<4
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+jupyterlab>=4.0,<5
+ipykernel>=6.25
