@@ -1,0 +1,8 @@
+{
+  "java.project.sourcePaths": ["."],
+  "java.project.outputPath": "bin",
+  "java.project.referencedLibraries": [
+    "junit6all.jar",
+    "checkthat6.jar"
+  ]
+}
